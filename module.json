@@ -3,6 +3,11 @@
   "version": "0.1.0",
   "api": 1,
   "name": { "uk": "Мій модуль", "ru": "Мой модуль", "en": "My module" },
+  "description": {
+    "uk": "Одне питання: гравець пише відповідь, ведучий її оцінює.",
+    "ru": "Один вопрос: игрок пишет ответ, ведущий его оценивает.",
+    "en": "One question: the player writes an answer, the host judges it."
+  },
   "players": { "min": 1 },
   "content": {
     "type": "object",

@@ -18,10 +18,11 @@ keeps the state and decides; it shows every other screen a view.
 
 | File | What it is |
 |---|---|
-| `module.json` | The manifest: id, version, names, who plays, the content and settings forms, the score limit, assets, and an `example` of the content for testing. |
+| `module.json` | The manifest: id, version, names, a `description` for the pack editor, who plays, the content and settings forms, the score limit, assets, and an `example` of the content for testing. A string field with `"format": "pack-audio"` lets the pack author choose one of the pack's audio files — play it with `game.media.playFile`. |
 | `index.html` | The one page every screen loads. |
 | `play.js`, `style.css` | The module's code and look, linked from `index.html`. |
 | `assets/` | Images, audio and video the module ships with, listed in `module.json`. |
+| `screenshot.png` | Optional: how the stage looks mid-question; the pack editor shows it with the cell. |
 
 Nothing outside the folder loads: no CDNs, no fonts from the web, no `fetch`. 10 MB at most.
 
