@@ -1,0 +1,28 @@
+/* The game's own tokens (--sv-*) and kit (sv-card, sv-timer): the module looks like the game.
+   The stage fills the frame; the body stays transparent. */
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: var(--sv-font-ui, system-ui);
+  background: transparent;
+  color: var(--sv-fg, #fff);
+}
+#screen {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 100%;
+  padding: 16px;
+  text-align: center;
+}
+.question {
+  font-size: clamp(20px, 4vw, 34px);
+  font-weight: 600;
+  max-width: 32ch;
+}

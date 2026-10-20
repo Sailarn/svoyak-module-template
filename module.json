@@ -1,0 +1,24 @@
+{
+  "id": "my-module",
+  "version": "0.1.0",
+  "api": 1,
+  "name": { "uk": "Мій модуль", "ru": "Мой модуль", "en": "My module" },
+  "players": { "min": 1 },
+  "content": {
+    "type": "object",
+    "required": ["question", "answer"],
+    "properties": {
+      "question": { "type": "string", "title": "Питання" },
+      "answer": { "type": "string", "title": "Відповідь" }
+    }
+  },
+  "settings": {
+    "type": "object",
+    "properties": {
+      "seconds": { "type": "integer", "title": "Час, с", "default": 30, "minimum": 5, "maximum": 120 }
+    }
+  },
+  "limits": { "maxScore": 1 },
+  "assets": [],
+  "example": { "question": "Столиця Португалії?", "answer": "Лісабон" }
+}
